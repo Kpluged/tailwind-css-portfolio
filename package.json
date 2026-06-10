@@ -1,0 +1,10 @@
+{
+  "name": "ebube-enukorah-portfolio",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node scripts/build-static.mjs",
+    "check": "node scripts/build-static.mjs --check-only"
+  }
+}
