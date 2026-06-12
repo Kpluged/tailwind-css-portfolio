@@ -672,6 +672,7 @@ body.is-loading {
 .hero__actions {
   display: flex;
   flex-wrap: wrap;
+  align-items: center;
   gap: 12px;
   margin-top: var(--space-md);
 }
@@ -714,27 +715,25 @@ body.is-loading {
 }
 
 .scroll-cue {
-  position: absolute;
-  right: auto;
-  bottom: var(--space-lg);
-  left: 77.5%;
-  display: grid;
+  position: static;
+  display: inline-flex;
   align-items: center;
-  justify-items: center;
-  width: 40px;
-  height: 52px;
+  justify-content: center;
+  flex: 0 0 1px;
+  width: 1px;
+  height: 3.2rem;
+  margin-inline: 2px;
   color: transparent;
-  transform: translateX(-50%);
-  transition: color var(--transition), transform var(--transition);
+  transform: none;
+  transition: opacity var(--transition);
 }
 
 .scroll-cue::before {
   content: "";
   display: block;
   width: 1px;
-  height: 40px;
-  background: rgba(245,197,66,0.58);
-  animation: scrollBounce 1.8s ease-in-out infinite;
+  height: 32px;
+  background: linear-gradient(180deg, transparent, rgba(245,197,66,0.68), transparent);
 }
 
 .scroll-cue span,
@@ -744,7 +743,8 @@ body.is-loading {
 
 .scroll-cue:hover {
   color: transparent;
-  transform: translateX(-50%) translateY(0.25rem);
+  opacity: 0.72;
+  transform: none;
 }
 
 .work,
@@ -1469,13 +1469,13 @@ body.is-loading {
   width: fit-content;
   min-height: auto;
   padding: 3px 12px;
-  border: 1px solid rgba(200,168,75,0.3);
+  border: 1px solid rgba(154,122,46,0.42);
   border-radius: 100px;
-  background: rgba(200,168,75,0.1);
-  color: #9A7A2E;
+  background: rgba(200,168,75,0.16);
+  color: #6F5318;
   font-family: var(--font-body);
   font-size: 11px;
-  font-weight: 500;
+  font-weight: 600;
   letter-spacing: 0.08em;
   line-height: 1.3;
 }
@@ -1497,11 +1497,11 @@ body.is-loading {
 .work-item__code,
 .project-card a,
 .card a {
-  color: #C8A84B;
+  color: #735715;
   font-family: var(--font-body);
   font-size: 13px;
-  font-weight: 500;
-  letter-spacing: 0.05em;
+  font-weight: 600;
+  letter-spacing: 0.07em;
   transition: color 0.2s ease;
 }
 
@@ -1517,7 +1517,7 @@ body.is-loading {
 .work-item:hover .work-item__code,
 .project-card a:hover,
 .card a:hover {
-  color: #9A7A2E;
+  color: #4F3A0B;
 }
 
 .work-item:hover .work-item__code::after,
@@ -1677,11 +1677,6 @@ body.is-reveal-settled [data-reveal] {
     padding: 12px 20px;
   }
 
-  .scroll-cue {
-    left: 50%;
-    right: auto;
-  }
-
   .work-item,
   .project-hero,
   .project-gallery,
@@ -1807,6 +1802,10 @@ body.is-reveal-settled [data-reveal] {
 
   .hero__button {
     flex-basis: 100%;
+  }
+
+  .hero__actions .scroll-cue {
+    display: none;
   }
 
   .project-tags span,
