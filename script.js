@@ -64,51 +64,51 @@ const ceonProjectModules = [
 
 const amsProjectModules = [
   {
-    kicker: "01 / Command Center",
-    title: "Real-time visibility for every company asset",
-    meta: "Dashboard / Operations",
+    kicker: "01 / Portfolio Overview",
+    title: "Portfolio intelligence for 752 live assets",
+    meta: "Dashboard / Analytics",
     body:
-      "The dashboard gives HOCCAPITAL a fast operational snapshot: total assets, assigned items, available inventory, repairs, damaged or lost items, and total portfolio value.",
+      "A.M.S now opens around a portfolio overview that turns the register into an operational readout: 752 assets, 28 sites, availability, assignment utilization, book-value readiness, data health, category distribution, and status mix.",
     bullets: [
-      "Asset health and availability at a glance",
-      "Status cards for leadership and operations teams",
-      "A command-center visual language for internal confidence",
+      "Import, export, and add-asset actions are available from the dashboard",
+      "Data-health gaps expose missing costs and photos before reporting breaks",
+      "Category and status breakdowns help leaders see portfolio shape quickly",
     ],
   },
   {
-    kicker: "02 / Secure Access",
-    title: "A login experience that feels private and intentional",
-    meta: "Authentication / Internal tools",
+    kicker: "02 / Location Governance",
+    title: "Asset locations that act like operational filters",
+    meta: "Locations / Data quality",
     body:
-      "The member login introduces the system as an internal console, with a focused sign-in flow and premium HOCCAPITAL brand atmosphere before users enter the workspace.",
+      "The locations view groups the portfolio by physical site and floor so teams can inspect Ground Floor Lounge, Compound, Poolside, Gatehouse, and other spaces with category counts and portfolio-value context.",
     bullets: [
-      "Dedicated member login surface",
-      "Clear internal-use positioning",
-      "High-contrast interface designed for trust and control",
+      "View assets opens a filtered register for that location",
+      "Rename and merge reduce duplicate site names and messy records",
+      "Delete-all controls support careful cleanup for full locations",
     ],
   },
   {
-    kicker: "03 / Asset Registry",
-    title: "Searchable records for tracking and accountability",
-    meta: "Tables / Asset management",
+    kicker: "03 / Command K",
+    title: "Critical actions in a second",
+    meta: "Command palette / Workflow speed",
     body:
-      "The all-assets view turns the company inventory into a searchable registry with asset tags, categories, state/substate labels, assignment fields, locations, cost, and bulk actions.",
+      "The Cmd/Ctrl+K palette gives admins a fast operating layer for searching assets, jumping to pages, adding an asset, scanning an asset tag, or signing out without digging through navigation.",
     bullets: [
-      "Search by name, tag, serial, and category",
-      "State and substate filtering for fast triage",
-      "Import, export CSV, print labels, and add-asset actions",
+      "Asset search uses the same live register data",
+      "Quick actions cover add asset, scan asset tag, and sign out",
+      "Navigation is grouped into Operations, Intelligence, and Administration",
     ],
   },
   {
-    kicker: "04 / Reporting Flow",
-    title: "Built to replace scattered spreadsheets with one source of truth",
-    meta: "Reporting / Process design",
+    kicker: "04 / Full-stack System",
+    title: "A React and Supabase foundation for real operations",
+    meta: "Engineering / Product systems",
     body:
-      "A.M.S centralizes everyday asset workflows so teams can maintain cleaner records, reduce manual follow-ups, and create better audit trails across departments and offices.",
+      "The product is built as a functional internal system, not a static mockup, with authenticated roles, protected routes, Supabase-backed asset records, audit activity, reports, notifications, QR workflows, and responsive enterprise UI.",
     bullets: [
-      "Portfolio value and purchase cost visibility",
-      "Maintenance and damaged/lost tracking",
-      "Designed for repeated daily operational use",
+      "Admin, manager, and staff roles shape visible actions",
+      "Asset lifecycle workflows cover assignment, maintenance, reporting, and approvals",
+      "Designed to keep data quality and daily operations connected",
     ],
   },
 ];
