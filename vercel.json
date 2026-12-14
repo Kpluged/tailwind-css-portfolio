@@ -3,5 +3,172 @@
   "cleanUrls": true,
   "installCommand": "npm install",
   "outputDirectory": "dist",
-  "trailingSlash": false
+  "trailingSlash": false,
+  "redirects": [
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "host",
+          "value": "www.forje.me"
+        }
+      ],
+      "destination": "https://forje.me/",
+      "permanent": true
+    },
+    {
+      "source": "/index",
+      "has": [
+        {
+          "type": "host",
+          "value": "www.forje.me"
+        }
+      ],
+      "destination": "https://studio.forje.me/",
+      "permanent": true
+    },
+    {
+      "source": "/ams",
+      "has": [
+        {
+          "type": "host",
+          "value": "www.forje.me"
+        }
+      ],
+      "destination": "https://studio.forje.me/ams",
+      "permanent": true
+    },
+    {
+      "source": "/business-card",
+      "has": [
+        {
+          "type": "host",
+          "value": "www.forje.me"
+        }
+      ],
+      "destination": "https://studio.forje.me/business-card",
+      "permanent": true
+    },
+    {
+      "source": "/contact",
+      "has": [
+        {
+          "type": "host",
+          "value": "www.forje.me"
+        }
+      ],
+      "destination": "https://studio.forje.me/contact",
+      "permanent": true
+    },
+    {
+      "source": "/digitrak",
+      "has": [
+        {
+          "type": "host",
+          "value": "www.forje.me"
+        }
+      ],
+      "destination": "https://studio.forje.me/digitrak",
+      "permanent": true
+    },
+    {
+      "source": "/hoc-card",
+      "has": [
+        {
+          "type": "host",
+          "value": "www.forje.me"
+        }
+      ],
+      "destination": "https://studio.forje.me/hoc-card",
+      "permanent": true
+    },
+    {
+      "source": "/projects",
+      "has": [
+        {
+          "type": "host",
+          "value": "www.forje.me"
+        }
+      ],
+      "destination": "https://studio.forje.me/projects",
+      "permanent": true
+    },
+    {
+      "source": "/support",
+      "has": [
+        {
+          "type": "host",
+          "value": "www.forje.me"
+        }
+      ],
+      "destination": "https://studio.forje.me/support",
+      "permanent": true
+    },
+    {
+      "source": "/services",
+      "has": [
+        {
+          "type": "host",
+          "value": "www.forje.me"
+        }
+      ],
+      "destination": "https://forje.me/services",
+      "permanent": true
+    },
+    {
+      "source": "/studio",
+      "has": [
+        {
+          "type": "host",
+          "value": "www.forje.me"
+        }
+      ],
+      "destination": "https://forje.me/studio",
+      "permanent": true
+    },
+    {
+      "source": "/work",
+      "has": [
+        {
+          "type": "host",
+          "value": "www.forje.me"
+        }
+      ],
+      "destination": "https://forje.me/work",
+      "permanent": true
+    },
+    {
+      "source": "/sitemap.xml",
+      "has": [
+        {
+          "type": "host",
+          "value": "www.forje.me"
+        }
+      ],
+      "destination": "https://forje.me/sitemap.xml",
+      "permanent": true
+    },
+    {
+      "source": "/robots.txt",
+      "has": [
+        {
+          "type": "host",
+          "value": "www.forje.me"
+        }
+      ],
+      "destination": "https://forje.me/robots.txt",
+      "permanent": true
+    },
+    {
+      "source": "/work/:path*",
+      "has": [
+        {
+          "type": "host",
+          "value": "www.forje.me"
+        }
+      ],
+      "destination": "https://forje.me/work/:path*",
+      "permanent": true
+    }
+  ]
 }
